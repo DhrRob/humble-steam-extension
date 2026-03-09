@@ -1,0 +1,25 @@
+{
+  "manifest_version": 3,
+  "name": "Humble Steam Links & Reviews",
+  "version": "1.1",
+  "description": "Seamlessly adds Steam store links, review stats, Deck compatibility, prices, and player counts.",
+  "permissions": ["storage"],
+  "host_permissions": [
+    "https://*.steampowered.com/*",
+    "https://*.steamcommunity.com/*",
+    "https://api.steampowered.com/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://www.humblebundle.com/*"],
+      "css": ["styles.css"],
+      "js": ["content.js"]
+    }
+  ],
+  "icons": {
+    "128": "icon.png"
+  }
+}

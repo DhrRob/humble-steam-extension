@@ -1,0 +1,119 @@
+.humble-steam-extension-container {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    font-size: 13px;
+    font-weight: 500;
+    margin-top: 6px;
+    margin-bottom: 8px;
+    color: #999;
+    font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+    line-height: 1.2;
+}
+
+.steam-primary-row {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.steam-badges-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin-top: 2px;
+}
+
+.steam-loading,
+.steam-not-found {
+    font-style: italic;
+    font-size: 12px;
+    opacity: 0.6;
+}
+
+.steam-store-link {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    color: #cbd3dd;
+    text-decoration: none;
+    transition: color 0.2s ease;
+    cursor: pointer;
+}
+
+.steam-store-link:hover {
+    color: #ffffff;
+}
+
+.steam-icon {
+    opacity: 0.9;
+}
+
+.steam-divider {
+    margin: 0 6px;
+    opacity: 0.4;
+}
+
+.steam-reviews {
+    cursor: help;
+}
+
+.steam-price {
+    color: #a8d672;
+    /* Friendly green for pricing */
+    font-weight: bold;
+}
+
+/* Badges styling */
+.steam-badge {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    background: rgba(255, 255, 255, 0.08);
+    border-radius: 12px;
+    padding: 3px 8px;
+    font-size: 11px;
+    white-space: nowrap;
+}
+
+.deck-verified {
+    background: rgba(84, 165, 72, 0.2);
+    color: #8fd684;
+}
+
+.deck-playable {
+    background: rgba(225, 175, 40, 0.2);
+    color: #ffd860;
+}
+
+.deck-unsupported {
+    background: rgba(163, 76, 37, 0.2);
+    color: #e47c55;
+}
+
+.badge-players {
+    background: rgba(102, 192, 244, 0.15);
+    color: #66C0F4;
+}
+
+.badge-feature {
+    background: rgba(153, 153, 153, 0.15);
+    color: #cccccc;
+}
+
+/* Colors mapped from Steam's official storefront scheme */
+.review-positive {
+    color: #66C0F4;
+}
+
+.review-mixed {
+    color: #B9A074;
+}
+
+.review-negative {
+    color: #A34C25;
+}
+
+.review-neutral {
+    color: #888888;
+}
